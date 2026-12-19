@@ -2,6 +2,7 @@ git+https://github.com/deepxfinance/deepx-python-sdk.git
 websockets
 python-socks
 eth-account
+cffi
 coincurve
 eth-abi
 eth-utils

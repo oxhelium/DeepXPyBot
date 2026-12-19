@@ -1,1 +1,1 @@
-1+3
+worker: bash start_tick1.sh

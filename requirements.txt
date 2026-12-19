@@ -1,3 +1,4 @@
+git+https://github.com/deepxfinance/deepx-python-sdk.git
 websockets
 python-socks
 eth-account
@@ -6,4 +7,3 @@ eth-abi
 eth-utils
 hexbytes
 scalecodec
-git+https://github.com/deepxfinance/deepx-python-sdk.git

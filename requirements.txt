@@ -6,3 +6,4 @@ eth-abi
 eth-utils
 hexbytes
 scalecodec
+git+https://github.com/deepxfinance/deepx-python-sdk.git
